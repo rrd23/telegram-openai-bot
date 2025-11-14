@@ -47,9 +47,6 @@ venv.bak/
 *.log
 logs/
 
-# Docker
-.dockerignore
-
 # OS
 Thumbs.db
 
