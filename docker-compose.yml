@@ -1,0 +1,8 @@
+services:
+  telegram_bot:
+    build: .
+    container_name: telegram_ai_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    tty: true
